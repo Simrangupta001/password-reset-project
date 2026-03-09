@@ -1,5 +1,5 @@
 # Password Reset Project 🔐
-
+CLICK THE LINK    https://password-reset-project--simranitian.replit.app
 Generate random secure passwords with one click in your browser!
 
 ## Quick Start 🚀
@@ -45,4 +45,5 @@ python3 simple_reset.py
 - **Can't find python?** → Use `/usr/local/bin/python3` instead
 
 ---
-**Created by:** Simran Kumari Gupta | **GitHub:** [password-reset-project](https://github.com/Simrangupta001/password-reset-project)
+**Created by:** Simran Kumari Gupta | **GitHub:** [password-reset-project] 
+CLICK THE LINK  https://password-reset-project--simranitian.replit.app
